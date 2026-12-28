@@ -1,6 +1,6 @@
 # LLM.Learning
 
-A .NET 10 project I built to learn how LLM apps work by taking one small, realistic job all the way through: an assistant for a tattoo studio's front desk. It is a learning project, not a product. The studio, customers and handbook are made up.
+**This is a personal learning project.** I built it on my own, to teach myself how LLM apps work, by taking one small, realistic job all the way through: an assistant for a tattoo studio's front desk. It is not a product and it is not used by anyone. The studio, customers and handbook are made up.
 
 The job: staff talk to the assistant while a customer is on the phone. It finds an appointment, proposes cancelling it, finds people who could take the freed slot, and drafts messages to them.
 
